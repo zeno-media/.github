@@ -12,5 +12,6 @@ Zeno runs the audio infrastructure underneath: streaming, AutoDJ, podcast hostin
 | --- | --- | --- |
 | [**Podcast to Radio**](https://github.com/zeno-media/zeno-podcast-to-radio) | Turns any podcast into a 24/7 radio station | [Try it live](https://zeno-retro-radio.netlify.app) |
 | [**Retro Podcasts**](https://github.com/zeno-media/zeno-retro-podcasts) | Your own podcast platform, with creators, uploads, RSS feeds and stats | [Try it live](https://zeno-retro-podcasts.netlify.app) |
+| [**Team Talk**](https://github.com/zeno-media/zeno-team-talk) | Makes a five-minute podcast about your sports teams, with two AI hosts | [Try it live](https://zeno-team-talk.netlify.app) |
 
 Looking for ideas or prompts? Start with the [examples guide](https://github.com/zeno-media/zeno-mcp-examples).
