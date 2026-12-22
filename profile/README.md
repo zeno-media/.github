@@ -1,0 +1,16 @@
+# Build new audio experiences on Zeno
+
+Turn a podcast into a radio station. Launch a podcast network. Give your app its own live channel.
+
+Zeno runs the audio infrastructure underneath: streaming, AutoDJ, podcast hosting, RSS feeds, transcripts and listener stats. You build the experience on top.
+
+**[Start building for free](https://podcast-mcp.zenomedia.com/developers/quickstart/?utm_source=github&utm_medium=readme&utm_campaign=org-profile)** with your AI assistant and the Zeno MCP. No card needed.
+
+## Open source apps to try and fork
+
+| App | What it does | |
+| --- | --- | --- |
+| [**Podcast to Radio**](https://github.com/zeno-media/zeno-podcast-to-radio) | Turns any podcast into a 24/7 radio station | [Try it live](https://zeno-retro-radio.netlify.app) |
+| [**Retro Podcasts**](https://github.com/zeno-media/zeno-retro-podcasts) | Your own podcast platform, with creators, uploads, RSS feeds and stats | [Try it live](https://zeno-retro-podcasts.netlify.app) |
+
+Looking for ideas or prompts? Start with the [examples guide](https://github.com/zeno-media/zeno-mcp-examples).
